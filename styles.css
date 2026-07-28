@@ -1,0 +1,74 @@
+/* Minimalista + Retro styles */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	margin:0;
+	background: radial-gradient(circle at 10% 10%, #efe6d6, #f7f4ee 40%);
+	font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+	color:#1f2937;
+}
+
+.card{
+	width:360px;
+	background: linear-gradient(180deg,#f7f3ea 0%, #efe6d6 100%);
+	border-radius:14px;
+	padding:20px;
+	box-shadow: 0 10px 30px rgba(16,24,40,0.12), inset 0 2px 0 rgba(255,255,255,0.6);
+	border:1px solid rgba(31,41,55,0.06);
+}
+
+h1{margin:0 0 14px 0;font-size:18px;text-align:center;letter-spacing:1px}
+
+form{display:flex;flex-direction:column;gap:10px}
+label{font-size:13px}
+input{padding:10px;border:1px solid #d6cfc0;border-radius:6px;background:#fff}
+button[type="submit"]{padding:10px;border:none;background:#3b82f6;color:#fff;border-radius:8px;cursor:pointer}
+button[type="submit"]:active{transform:translateY(1px)}
+.error{color:#b91c1c;font-size:13px}
+
+/* Display: estilo retro (pantalla digital/LED) */
+.display{
+	background: #071015;
+	color: #7ef29a; /* verde retro */
+	padding:16px 12px;
+	border-radius:8px;
+	text-align:right;
+	font-family: 'Courier New', Courier, monospace;
+	font-size:34px;
+	letter-spacing:2px;
+	box-shadow: inset 0 -6px 18px rgba(0,0,0,0.6), 0 6px 18px rgba(2,6,23,0.35);
+	margin-bottom:12px;
+}
+
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.keys button{
+	background: linear-gradient(180deg,#f3efe6,#e0d6c3);
+	color:#111827;
+	padding:14px;
+	border-radius:8px;
+	font-size:16px;
+	border:2px solid #bfb7a6;
+	box-shadow: 0 6px 0 #a89d8b;
+	cursor:pointer;
+	transition:transform .05s, box-shadow .05s;
+}
+.keys button:active{transform:translateY(4px);box-shadow:0 2px 0 #a89d8b}
+
+/* Operadores y acciones */
+.keys button[data-op]{background: linear-gradient(180deg,#ffd8a8,#ffb86b);border-color:#d4a86b}
+#equals{background: linear-gradient(180deg,#8fe3b3,#10b981);color:#fff;border-color:#0f9a63;box-shadow:0 6px 0 #0b6b47}
+#clear{background: linear-gradient(180deg,#ffb3b3,#ef4444);color:#fff;border-color:#c93b3b;box-shadow:0 6px 0 #a12b2b}
+#logout{grid-column:span 2;background:linear-gradient(180deg,#cfd5df,#9aa6b2);color:#fff;border-color:#8a98a7;box-shadow:0 6px 0 #6b7380}
+
+/* Ajustes responsivos */
+@media (max-width:420px){
+	.card{width:92vw}
+	.display{font-size:28px}
+}
+
+/* Pequeños detalles retro */
+.keys button{font-weight:600}
+

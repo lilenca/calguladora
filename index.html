@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login - Calculadora</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Iniciar sesión</h1>
+    <form id="loginForm">
+      <label>Usuario</label>
+      <input type="text" id="user" required />
+      <label>Contraseña</label>
+      <input type="password" id="pass" required />
+      <button type="submit">Entrar</button>
+      <p id="error" class="error" aria-live="polite"></p>
+    </form>
+  </main>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
